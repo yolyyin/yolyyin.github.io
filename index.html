@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tingyun Yin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Tingyun Yin — PhD student in machine learning at KTH Royal Institute of Technology, working on singular learning theory, generalization and model compression." />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Top navigation -->
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="site-title"><a href="#about">Tingyun Yin</a></div>
+
+      <nav class="site-nav">
+        <div class="site-nav-links">
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#projects">Projects</a>
+          <a href="blog/index.html">Notes</a>
+        </div>
+        <div class="header-icons">
+          <a class="icon-button" href="mailto:tingyun@kth.se" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a class="icon-button" href="https://github.com/yolyyin" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a class="icon-button" href="https://www.linkedin.com/in/yuli-tingyun-yin-28b00a5b/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <!-- Uncomment and fill in when available:
+          <a class="icon-button" href="https://scholar.google.com/citations?user=XXXX" target="_blank" rel="noopener" aria-label="Google Scholar">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </a>
+          -->
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrapper">
+
+    <!-- About -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <div class="about-hero-inner">
+        <div class="about-photo">
+          <img src="assets/img/avatar.jpg" alt="Tingyun Yin">
+        </div>
+
+        <div class="about-copy">
+          <p>
+            Hi, welcome! I am Tingyun Yin, a PhD student in machine learning at
+            <a href="https://www.kth.se/" target="_blank" rel="noopener">KTH Royal Institute of Technology</a>
+            in Stockholm, supervised by
+            <a href="https://trappmartin.github.io/" target="_blank" rel="noopener">Martin Trapp</a>.
+          </p>
+          <p>
+            My research sits at the intersection of probabilistic machine learning and the theory of
+            deep learning. I am particularly interested in how <strong>singular learning theory</strong>
+            can explain the relationship between <strong>generalization</strong>,
+            <strong>parameter uncertainty</strong> and <strong>model compression</strong>, and in
+            tractable probabilistic models as a testbed for these questions.
+          </p>
+          <p>
+            Before my PhD, I obtained an MSc in Computer Science from Trinity College Dublin, where I
+            worked on multimodal transformers for co-speech gesture representation. Earlier, I studied
+            engineering management at MIT and architecture at Tsinghua University, and spent several
+            years as a machine learning engineer working on generative models and computer vision.
+          </p>
+          <ul class="interests">
+            <li>Singular learning theory</li>
+            <li>Bayesian deep learning</li>
+            <li>Model compression</li>
+            <li>Probabilistic circuits</li>
+            <li>Generalization theory</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section id="news" class="section">
+      <h2>News</h2>
+      <ul class="news-list">
+        <li><span class="news-date">2026</span><span>Started my PhD at KTH with Martin Trapp, working on singular learning theory for generalization and model compression.</span></li>
+        <li><span class="news-date">2024</span><span>Awarded the TCD E3 Excellence Postgraduate Scholarship in Engineering, Environment and Emerging Technologies.</span></li>
+      </ul>
+    </section>
+
+    <!-- Research -->
+    <section id="research" class="section">
+      <h2>Current Research</h2>
+      <div class="research-card">
+        <h3>Understanding generalization and model compression through singular learning theory</h3>
+        <p>
+          Generalization, parameter uncertainty and model compression form a closely linked triangle in
+          deep neural networks. Most compression methods rely on local Hessian curvature and focus on
+          reconstructing parameters under small perturbations, overlooking the global geometry of the
+          parameter space. Singular learning theory (SLT) offers a principled way to describe this
+          geometry. My PhD project explores:
+        </p>
+        <ul>
+          <li><strong>Analytical learning coefficients for tractable models</strong> &mdash; deriving closed-form local learning coefficients (LLCs) for tractable probabilistic models such as probabilistic circuits.</li>
+          <li><strong>Reliable LLC estimation</strong> &mdash; scalable estimators based on variational inference and advanced MCMC, with quantified estimation uncertainty.</li>
+          <li><strong>Singularity-aware Bayesian compression</strong> &mdash; compression strategies that combine posterior uncertainty with singular geometry to better preserve generalization.</li>
+          <li><strong>Connecting theories of generalization</strong> &mdash; relating SLT, PAC-Bayesian bounds and minimum description length.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <a class="project" href="https://github.com/yolyyin/GestureBERT" target="_blank" rel="noopener">
+          <h3><i class="fa-brands fa-github"></i> GestureBERT</h3>
+          <p>Self-supervised BERT-style model jointly encoding upper-body motion and handshape for gesture representation.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <ul class="timeline">
+        <li><span class="when">2026 &ndash; present</span><span><strong>PhD in Machine Learning</strong>, KTH Royal Institute of Technology</span></li>
+        <li><span class="when">2024 &ndash; 2025</span><span><strong>MSc in Computer Science</strong>, Trinity College Dublin</span></li>
+        <li><span class="when">2016 &ndash; 2018</span><span><strong>MSc in Engineering Management</strong>, Massachusetts Institute of Technology</span></li>
+        <li><span class="when">2009 &ndash; 2013</span><span><strong>BArch in Architecture</strong>, Tsinghua University</span></li>
+      </ul>
+    </section>
+
+    <!-- Notes -->
+    <section id="notes" class="section">
+      <h2>Notes</h2>
+      <p>I occasionally write notes on things I am learning. See the <a href="blog/index.html">notes index</a>.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    &copy; <span id="year">2026</span> Tingyun Yin
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
